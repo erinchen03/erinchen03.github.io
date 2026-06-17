@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erin Chen - Full-Stack Developer & Creative Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text" data-en="EC" data-zh="EC">EC</span>
+            </div>
+            <div class="nav-right">
+                <button class="lang-toggle" id="langToggle" title="切換語言">
+                    <span class="lang-icon">🌍</span>
+                    <span class="lang-text" data-en="中文" data-zh="English">中文</span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" title="切換主題">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-name" data-en="Erin Chen" data-zh="Erin Chen">Erin Chen</h1>
+                <p class="hero-title" data-en="Nursing × Gerontology × Innovation" data-zh="Nursing × Gerontology × Innovation">Nursing × Gerontology × Innovation</p>
+                <p class="hero-subtitle" data-en="A researcher and healthcare innovator building age-friendly experiences." data-zh="以研究與醫療創新打造樂齡友善體驗。">以研究與醫療創新打造樂齡友善體驗。</p>
+                <div class="hero-dashboard">
+                    <div class="dashboard-tagline" data-en="Dashboard overview" data-zh="儀表板概念">儀表板概念</div>
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <span class="dashboard-value">1+</span>
+                            <span class="dashboard-label" data-en="Research Projects" data-zh="研究計畫">研究計畫</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <span class="dashboard-value">10+</span>
+                            <span class="dashboard-label" data-en="Projects" data-zh="專案">專案</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <span class="dashboard-value">15+</span>
+                            <span class="dashboard-label" data-en="Activities" data-zh="活動經驗">活動經驗</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <span class="dashboard-value">5+</span>
+                            <span class="dashboard-label" data-en="Competitions" data-zh="競賽">競賽</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary" data-en="Get in Touch" data-zh="聯絡我">聯絡我</a>
+                    <a href="#about" class="btn btn-secondary" data-en="Learn More" data-zh="瞭解更多">瞭解更多</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-image">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" alt="Profile">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-en="Scroll to explore" data-zh="向下滾動探索">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="About Me" data-zh="關於我">關於我</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card card-1">
+                    <div class="card-icon">💻</div>
+                    <h3 data-en="Development" data-zh="開發">開發</h3>
+                    <p data-en="5+ years building scalable web applications with React, Vue, and Node.js" data-zh="5年以上使用React、Vue和Node.js開發可擴展的網頁應用程式">5年以上使用React、Vue和Node.js開發可擴展的網頁應用程式</p>
+                </div>
+                <div class="about-card card-2">
+                    <div class="card-icon">🎨</div>
+                    <h3 data-en="Design" data-zh="設計">設計</h3>
+                    <p data-en="Passion for UI/UX design creating intuitive and beautiful user interfaces" data-zh="熱衷於UI/UX設計，創作直覺且精美的使用者介面">熱衷於UI/UX設計，創作直覺且精美的使用者介面</p>
+                </div>
+                <div class="about-card card-3">
+                    <div class="card-icon">🚀</div>
+                    <h3 data-en="Innovation" data-zh="創新">創新</h3>
+                    <p data-en="Continuously exploring new technologies and pushing creative boundaries" data-zh="持續探索新技術並突破創意邊界">持續探索新技術並突破創意邊界</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Achievements" data-zh="事蹟">事蹟</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-content">
+                        <h3 data-en="Startup Co-Founder" data-zh="新創公司共同創辦人">新創公司共同創辦人</h3>
+                        <p class="achievement-year">2021 - 2024</p>
+                        <p data-en="Founded and grew a SaaS platform with 10k+ active users, managed team of 8 developers" data-zh="創辦並發展一個擁有10k+活躍使用者的SaaS平台，管理8名開發者團隊">創辦並發展一個擁有10k+活躍使用者的SaaS平台，管理8名開發者團隊</p>
+                        <div class="achievement-tags">
+                            <span>Leadership</span>
+                            <span>Product</span>
+                            <span>Growth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-content">
+                        <h3 data-en="Award Winner" data-zh="獲獎者">獲獎者</h3>
+                        <p class="achievement-year">2023</p>
+                        <p data-en="Won 'Best Tech Innovation' award at Taiwan Web Summit for AI-powered design tool" data-zh="於台灣網頁高峰會因AI驅動的設計工具獲得「最佳科技創新獎」">於台灣網頁高峰會因AI驅動的設計工具獲得「最佳科技創新獎」</p>
+                        <div class="achievement-tags">
+                            <span>AI/ML</span>
+                            <span>Design</span>
+                            <span>Innovation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-content">
+                        <h3 data-en="Tech Speaker" data-zh="技術講者">技術講者</h3>
+                        <p class="achievement-year">2022 - Present</p>
+                        <p data-en="Delivered talks at 15+ international conferences on modern web development and design systems" data-zh="在15個以上國際會議中演講現代網頁開發和設計系統">在15個以上國際會議中演講現代網頁開發和設計系統</p>
+                        <div class="achievement-tags">
+                            <span>Speaking</span>
+                            <span>Education</span>
+                            <span>Community</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-content">
+                        <h3 data-en="Open Source" data-zh="開源貢獻">開源貢獻</h3>
+                        <p class="achievement-year">2018 - Present</p>
+                        <p data-en="Maintained 5 popular open-source projects with 50k+ combined stars on GitHub" data-zh="維護5個熱門開源項目，GitHub總共獲得50k+星星">維護5個熱門開源項目，GitHub總共獲得50k+星星</p>
+                        <div class="achievement-tags">
+                            <span>Open Source</span>
+                            <span>GitHub</span>
+                            <span>Community</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Education" data-zh="學歷背景">學歷背景</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-marker"></div>
+                    <div class="education-content">
+                        <div class="education-degree">
+                            <h3 data-en="Bachelor of Nursing" data-zh="護理學系 學士學位">護理學系 學士學位</h3>
+                            <p class="education-school" data-en="National Taipei Medical University" data-zh="台北醫學大學">台北醫學大學</p>
+                        </div>
+                        <p class="education-year">2015 - 2019</p>
+                        <p data-en="Specialized in patient care, healthcare management, and clinical practice. Developed strong leadership and communication skills through clinical experience." data-zh="專精於患者照護、醫療管理及臨床實踐。透過臨床經驗培養了強大的領導力和溝通技巧。">專精於患者照護、醫療管理及臨床實踐。透過臨床經驗培養了強大的領導力和溝通技巧。</p>
+                        <div class="education-tags">
+                            <span>Healthcare</span>
+                            <span>Leadership</span>
+                            <span>Clinical Practice</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <div class="education-marker"></div>
+                    <div class="education-content">
+                        <div class="education-degree">
+                            <h3 data-en="High School Diploma" data-zh="高中畢業">高中畢業</h3>
+                            <p class="education-school" data-en="Jingmei Girls' High School" data-zh="景美女中">景美女中</p>
+                        </div>
+                        <p class="education-year">2011 - 2015</p>
+                        <p data-en="Excellent academic foundation with focus on science and mathematics. Actively participated in various school activities and competitions." data-zh="扎實的學術基礎，專注於科學和數學。積極參與各項學校活動和競賽。">扎實的學術基礎，專注於科學和數學。積極參與各項學校活動和競賽。</p>
+                        <div class="education-tags">
+                            <span>Science</span>
+                            <span>Mathematics</span>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Skills & Technologies" data-zh="技能 & 技術">技能 & 技術</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 data-en="Frontend" data-zh="前端">前端</h3>
+                    <div class="skill-list">
+                        <div class="skill-badge">React</div>
+                        <div class="skill-badge">Vue.js</div>
+                        <div class="skill-badge">TypeScript</div>
+                        <div class="skill-badge">CSS/SCSS</div>
+                        <div class="skill-badge">JavaScript</div>
+                        <div class="skill-badge">Tailwind</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Backend" data-zh="後端">後端</h3>
+                    <div class="skill-list">
+                        <div class="skill-badge">Node.js</div>
+                        <div class="skill-badge">Python</div>
+                        <div class="skill-badge">PostgreSQL</div>
+                        <div class="skill-badge">MongoDB</div>
+                        <div class="skill-badge">GraphQL</div>
+                        <div class="skill-badge">REST APIs</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Tools & DevOps" data-zh="工具 & DevOps">工具 & DevOps</h3>
+                    <div class="skill-list">
+                        <div class="skill-badge">Git</div>
+                        <div class="skill-badge">Docker</div>
+                        <div class="skill-badge">AWS</div>
+                        <div class="skill-badge">CI/CD</div>
+                        <div class="skill-badge">Webpack</div>
+                        <div class="skill-badge">Figma</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Design" data-zh="設計">設計</h3>
+                    <div class="skill-list">
+                        <div class="skill-badge">UI/UX</div>
+                        <div class="skill-badge">Prototyping</div>
+                        <div class="skill-badge">Animation</div>
+                        <div class="skill-badge">Branding</div>
+                        <div class="skill-badge">User Testing</div>
+                        <div class="skill-badge">Accessibility</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Featured Projects" data-zh="精選專案">精選專案</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop" alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-en="View Project" data-zh="查看專案">查看專案</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-en="CloudSync Platform" data-zh="CloudSync平台">CloudSync平台</h3>
+                        <p data-en="A real-time collaboration tool for remote teams. Built with React, Node.js and WebSocket." data-zh="遠端團隊即時協作工具。採用React、Node.js和WebSocket構建。">遠端團隊即時協作工具。採用React、Node.js和WebSocket構建。</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>WebSocket</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop" alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-en="View Project" data-zh="查看專案">查看專案</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-en="DesignFlow Studio" data-zh="DesignFlow設計室">DesignFlow設計室</h3>
+                        <p data-en="AI-powered design tool that generates UI components from natural language descriptions." data-zh="由AI驅動的設計工具，可從自然語言描述生成UI元件。">由AI驅動的設計工具，可從自然語言描述生成UI元件。</p>
+                        <div class="project-tags">
+                            <span>AI/ML</span>
+                            <span>Design</span>
+                            <span>Vue.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-aeb19be489c7?w=600&h=400&fit=crop" alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" data-en="View Project" data-zh="查看專案">查看專案</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-en="Analytics Dashboard" data-zh="分析儀表板">分析儀表板</h3>
+                        <p data-en="Beautiful and responsive analytics dashboard with real-time data visualization and insights." data-zh="具有實時數據可視化和見解的美觀且響應式分析儀表板。">具有實時數據可視化和見解的美觀且響應式分析儀表板。</p>
+                        <div class="project-tags">
+                            <span>Data Viz</span>
+                            <span>React</span>
+                            <span>D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Get In Touch" data-zh="聯絡我">聯絡我</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4 data-en="Email" data-zh="電郵">電郵</h4>
+                            <p><a href="mailto:hello@erinchen.dev">hello@erinchen.dev</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4 data-en="Location" data-zh="位置">位置</h4>
+                            <p data-en="Taipei, Taiwan" data-zh="台北，台灣">台北，台灣</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h4 data-en="Availability" data-zh="可用性">可用性</h4>
+                            <p data-en="Open to freelance and full-time opportunities" data-zh="開放接受自由職業和全職機會">開放接受自由職業和全職機會</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name / 您的名字" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email / 您的電郵" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message / 您的訊息" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-en="Send Message" data-zh="傳送訊息">傳送訊息</button>
+                </form>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-links">
+                <h3 data-en="Follow Me" data-zh="追蹤我">追蹤我</h3>
+                <div class="social-grid">
+                    <a href="#" class="social-link" title="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 . 405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="social-link" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.722-2.004 1.418-.103.249-.129.597-.129.946v5.441h-3.554s.05-8.736 0-9.646h3.554v1.364c.429-.662 1.196-1.608 2.906-1.608 2.121 0 3.713 1.385 3.713 4.365v5.525zM5.337 8.855c-1.144 0-1.915-.761-1.915-1.712 0-.951.77-1.71 1.952-1.71 1.182 0 1.917.759 1.948 1.71 0 .951-.766 1.712-1.985 1.712zm1.581 11.597H3.635V9.859h3.283v10.593zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="#" class="social-link" title="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.953 4.57a10 10 0 002.856-3.864c-1.311.587-2.718 1.004-4.209 1.186 1.547-1.032 2.738-2.666 3.302-4.628-1.455.861-3.068 1.491-4.788 1.83-.69-1.165-2.125-1.894-3.71-1.894-2.81 0-5.09 2.02-5.09 4.507 0 .354.04.702.117 1.036-4.232-.422-7.979-2.236-10.495-5.313-.44.756-.704 1.635-.704 2.566 0 1.566.8 2.95 2.02 3.763-.744-.025-1.445-.228-2.055-.567v.056c0 2.18 1.55 4.001 3.605 4.415-.377.103-.775.16-1.186.16-.29 0-.573-.028-.848-.082.574 1.87 2.291 3.23 4.31 3.268-1.54 1.206-3.476 1.926-5.583 1.926-.363 0-.72-.021-1.072-.063 2.004 1.286 4.382 2.036 6.933 2.036 8.32 0 12.862-6.902 12.862-12.862 0-.196-.004-.391-.013-.585 1.326-.96 2.474-2.162 3.382-3.536z"/>
+                        </svg>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" class="social-link" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m5.521 17.708c-1.445 2.457-4.314 4.104-7.521 4.104-4.979 0-9.018-4.039-9.018-9.018s4.039-9.018 9.018-9.018c3.207 0 6.076 1.646 7.521 4.104M12.018 5.08c-3.85 0-6.979 3.129-6.979 6.979s3.129 6.979 6.979 6.979 6.979-3.129 6.979-6.979-3.129-6.979-6.979-6.979"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-en="© 2024 Erin Chen. All rights reserved." data-zh="© 2024 Erin Chen。版權所有。">© 2024 Erin Chen。版權所有。</p>
+            <p class="footer-note" data-en="Designed and built with passion" data-zh="用熱情設計和開發">用熱情設計和開發 ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
